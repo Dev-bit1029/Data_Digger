@@ -198,9 +198,9 @@ Run SQL commands to manage and analyze your database.
 ```text
 
 │
-├── database.sql
-│
 ├── README.md
+│
+├──data.sql
 │
 └── data.txt
 ```
